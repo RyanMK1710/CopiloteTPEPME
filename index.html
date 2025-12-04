@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copilote TPE-PME</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': {
+                '50': 'hsl(var(--color-primary-50, 210 16% 91%))',
+                '100': 'hsl(var(--color-primary-100, 211 17% 84%))',
+                '200': 'hsl(var(--color-primary-200, 212 21% 72%))',
+                '300': 'hsl(var(--color-primary-300, 212 28% 57%))',
+                '400': 'hsl(var(--color-primary-400, 212 32% 44%))',
+                '500': 'hsl(var(--color-primary-500, 211 39% 34%))',
+                '600': 'hsl(var(--color-primary-600, 211 36% 26%))',
+                '700': 'hsl(var(--color-primary-700, 211 38% 22%))',
+                '800': 'hsl(var(--color-primary-800, 212 37% 18%))',
+                '900': 'hsl(var(--color-primary-900, 212 37% 13%))',
+                '950': 'hsl(var(--color-primary-950, 213 36% 9%))',
+              },
+              'background': '#F4F5F7',
+              'brand': {
+                '50': '#eff6ff',
+                '100': '#dbeafe',
+                '200': '#bfdbfe',
+                '300': '#93c5fd',
+                '400': '#60a5fa',
+                '500': '#3b82f6',
+                '600': '#2563eb',
+                '700': '#1d4ed8',
+                '800': '#1e40af',
+                '900': '#1e3a8a',
+                '950': '#172554',
+              },
+              slate: {
+                50: '#f8fafc',
+                100: '#f1f5f9',
+                200: '#e2e8f0',
+                300: '#cbd5e1',
+                400: '#94a3b8',
+                500: '#64748b',
+                600: '#475569',
+                700: '#334155',
+                800: '#1e293b',
+                900: '#0f172a',
+              },
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.22.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.2.1",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.3",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.0.4",
+    "vite": "https://aistudiocdn.com/vite@^7.1.8"
+  }
+}
+</script>
+</head>
+  <body class="bg-background text-slate-800">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

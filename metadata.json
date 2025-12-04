@@ -1,0 +1,7 @@
+{
+  "name": "Copilote TPE-PME – Facturation, Comptabilité & CRM",
+  "description": "Une plateforme SaaS de gestion d’entreprise tout-en-un, conçue pour les TPE et PME. Votre copilote pour centraliser et automatiser la facturation, la comptabilité, le CRM, la gestion de stock et le pilotage de votre activité.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
